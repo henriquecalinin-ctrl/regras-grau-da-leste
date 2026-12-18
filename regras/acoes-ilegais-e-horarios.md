@@ -19,7 +19,7 @@ Além do horário, cada ação tem um **tempo de espera (cooldown)** para não v
 - 4.1.2 Só pode haver **uma ação grande por vez** na cidade (Fleeca, joalheria ou Banco Central). Lojinhas podem acontecer ao mesmo tempo, no máximo **2 simultâneas**.
 - 4.1.3 Entre 04h e 10h a cidade fica sem os assaltos da tabela acima. As **ações livres** (logo abaixo) continuam liberadas.
 - 4.2 Proibido assaltar quem está trabalhando em emprego legal no início da interação (ex.: entregador recém-saído), policial em serviço, médico em atendimento ou em zona segura.
-- 4.3 Roubo a pedestre: pode roubar **NPC** e também **outro jogador**, mas roubar jogador só é permitido **no horário de assalto**.
+- 4.3 Roubo a pedestre: pode roubar **NPC** e também **outro jogador**, mas roubar jogador só é permitido **no horário de assalto** (**22h às 07h**, horário do jogo).
 - 4.4 **Nenhuma ação** até **30 minutos antes de restart**.
 - 4.5 Negociação é obrigatória em ação com refém. Polícia e bandidos devem dar tempo de diálogo (mín. **3 min**).
 
@@ -89,9 +89,15 @@ Estas ações podem ser feitas **a qualquer hora**, sem mínimo de policiais, ma
 
 ### 4.G Roubo a residências
 
-- 4.G.1 Proibido arma de fogo: só taco, bastão e soco inglês.
-- 4.G.2 A polícia pode deter os bandidos ao chegar. Só vale fuga priorizada (regra 4.B.10). Só a polícia pode usar helicóptero.
-- 4.G.3 Bandidos: 1 a 3 · Policiais: 2 a 4 · Reféns: 1 a 3.
+{% hint style="warning" %}
+Horário de assalto: **22h às 07h** (horário do jogo).
+{% endhint %}
+
+- 4.G.1 É proibido o uso de **armas de fogo**. Somente taco, bastão e soco inglês.
+- 4.G.2 A polícia pode deter os bandidos assim que chegar no local.
+- 4.G.3 Nesta ação só pode ser **priorizada a fuga**: deve fugir da polícia e, se cair, dar fuga a pé até ser capturado. Caso caia do veículo e volte para ele, a polícia poderá efetuar disparos no pneu.
+- 4.G.4 Apenas a polícia pode usar helicóptero nesta ação.
+- 4.G.5 Bandidos: 1 a 3 · Policiais: 2 a 4 · Reféns: 1 a 3.
 
 ### 4.H Roubo a carro forte
 

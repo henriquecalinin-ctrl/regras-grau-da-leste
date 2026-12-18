@@ -1,9 +1,9 @@
-# Sequestro e reféns
+# 5. Sequestro e reféns
 
-Refém é coisa séria na quebrada. Sequestro tem tempo, tem limite e não tem combinado.
+Condições para sequestros e uso de reféns em ações.
 
 {% hint style="warning" %}
-Sequestro dura no máximo **20 minutos** (regra 5.1).
+Tempo máximo de sequestro: **20 minutos** (regra 5.1).
 {% endhint %}
 
 - 5.1 Sequestro máximo de **20 minutos**; proibido levar o refém para fora do mapa ou deixar em local sem saída.

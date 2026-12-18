@@ -1,9 +1,9 @@
-# RDM, VDM e combate
+# 3. RDM, VDM e combate
 
-Tiro e atropelo sem motivo não é RP, é bagunça. Aqui troca de tiro tem motivo, aviso e consequência.
+Regras para confrontos armados e uso de veículos. Todo combate precisa de motivo de RP e de aviso prévio.
 
 {% hint style="danger" %}
-**RDM e VDM são proibidos** (regras 3.1 e 3.2). Na tabela de [Punições](punicoes.md) entram como falta **Grave**.
+**RDM e VDM são proibidos** (regras 3.1 e 3.2) e entram como falta **Grave** na tabela de [Punições](punicoes.md).
 {% endhint %}
 
 - 3.1 **RDM (Random Deathmatch):** matar ou ferir sem motivo de RP e sem interação prévia. Proibido.

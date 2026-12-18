@@ -15,7 +15,7 @@ Classificação das infrações e penalidades aplicadas pela staff.
 | Gravíssima | Hack, venda com dinheiro real, Dark RP, discriminação | Ban permanente |
 
 - Reincidência sobe um nível.
-- **3 advertências = 1 banimento temporário.**
+- **3 advertências = banimento permanente.**
 - A staff pode aplicar wipe (perda de itens/dinheiro) conforme o caso.
 
 

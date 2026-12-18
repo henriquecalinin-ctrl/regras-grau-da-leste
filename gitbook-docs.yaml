@@ -1,6 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Grau da Leste Docs
+  title: Grau da Leste — Regras
   structure:
     - type: space
       key: regras

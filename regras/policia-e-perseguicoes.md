@@ -1,6 +1,6 @@
-# 🚓 Polícia e perseguições
+# 🚓 6. Polícia e perseguições
 
-A viatura colou? Fuga é RP também, mas tem regra. Vale pra quem corre e pra quem persegue.
+Conduta esperada de policiais e de suspeitos durante abordagens, perseguições e prisões.
 
 - 6.1 Policial deve seguir o código de conduta da corporação; abuso de autoridade é punido pela corregedoria e pela staff.
 - 6.2 Perseguição: proibido fugir para zona segura, entrar em interior para "sumir" ou deslogar.

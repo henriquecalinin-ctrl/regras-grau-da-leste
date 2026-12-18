@@ -1,6 +1,6 @@
 # 🛡️ Zonas seguras
 
-Tem lugar que é sagrado na quebrada. Nessas áreas ninguém mexe com ninguém.
+Áreas protegidas da cidade, onde nenhuma ação hostil é permitida.
 
 {% hint style="danger" %}
 Só a **praça** e o **hospital** são zonas seguras.

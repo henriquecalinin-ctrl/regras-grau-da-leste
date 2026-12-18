@@ -19,7 +19,7 @@ Além do horário, cada ação tem um **tempo de espera (cooldown)** para não v
 - 4.1.2 Só pode haver **uma ação grande por vez** na cidade (Fleeca, joalheria ou Banco Central). Lojinhas podem acontecer ao mesmo tempo, no máximo **2 simultâneas**.
 - 4.1.3 Entre 04h e 10h a cidade fica sem os assaltos da tabela acima. As **ações livres** (logo abaixo) continuam liberadas.
 - 4.2 Proibido assaltar quem está trabalhando em emprego legal no início da interação (ex.: entregador recém-saído), policial em serviço, médico em atendimento ou em zona segura.
-- 4.3 Roubo a pedestre é **somente de NPC**. Roubar outro jogador na rua sem uma ação da tabela é proibido.
+- 4.3 Roubo a pedestre: pode roubar **NPC** e também **outro jogador**, mas roubar jogador só é permitido **no horário de assalto**.
 - 4.4 **Nenhuma ação** até **30 minutos antes de restart**.
 - 4.5 Negociação é obrigatória em ação com refém. Polícia e bandidos devem dar tempo de diálogo (mín. **3 min**).
 
@@ -29,7 +29,7 @@ Estas ações podem ser feitas **a qualquer hora**, sem mínimo de policiais, ma
 
 | Ação | Máx. envolvidos | Regra principal |
 |---|---|---|
-| Roubo a pedestre (NPC) | 3 | Só pode roubar **NPC** (morador do jogo), nunca outro jogador |
+| Roubo a pedestre | 3 | **NPC** a qualquer hora; **jogador** só no **horário de assalto** |
 | Furto de moto / carro (parado na rua) | 2 | Proibido furtar no **point do grau**, em zona segura ou de quem acabou de logar |
 | Roubo de veículo com o dono (rendido) | 3 | Exige interação de RP antes; proibido puxar do carro sem RP |
 | Venda de drogas | — | Só nas **áreas da facção** ou na rua com RP; proibido vender em zona segura |

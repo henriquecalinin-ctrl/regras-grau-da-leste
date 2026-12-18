@@ -1,4 +1,6 @@
-# Ações ilegais e horários
+# 💰 Ações ilegais e horários
+
+Quer fazer corre? Na Grau da Leste tem hora, tem limite e tem fila. Confere a tabela antes de partir pra ação.
 
 {% hint style="warning" %}
 Horário de Brasília. Fora do horário, a ação **não pode** ser feita.
@@ -35,3 +37,8 @@ Estas ações podem ser feitas **a qualquer hora**, sem mínimo de policiais, ma
 
 - 4.A.1 Ação livre **não** dá direito a sequestro nem a trocar tiro sem motivo de RP.
 - 4.A.2 Mesmo sem horário, vale a **nova vida** e a proibição de ação **30 min antes do restart**.
+
+
+---
+
+<p align="center"><strong>GRAU DA LESTE</strong> — A quebrada é nossa, a regra também.</p>

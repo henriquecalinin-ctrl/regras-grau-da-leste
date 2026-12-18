@@ -1,6 +1,6 @@
-# Facções e áreas
+# 7. Facções e áreas
 
-Facção na Grau da Leste tem tamanho, área e regra pra guerra. Sem declaração, sem treta.
+Requisitos para facções oficiais, guerras e controle de áreas.
 
 {% hint style="warning" %}
 Facção oficial: mínimo de **8** e máximo de **25** membros ativos (regra 7.1).

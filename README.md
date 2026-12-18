@@ -14,7 +14,7 @@ Use o menu ao lado para navegar pelas regras.
 
 ## Acesso rápido
 
-<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>1. Regras gerais</strong></td><td>Conduta e convivência.</td><td><a href="regras/regras-gerais.md">regras-gerais.md</a></td></tr><tr><td><strong>💰 4. Ações ilegais e horários</strong></td><td>Horários, limites e tempos de espera.</td><td><a href="regras/acoes-ilegais-e-horarios.md">acoes-ilegais-e-horarios.md</a></td></tr><tr><td><strong>🏍️ 8. Regras exclusivas do Grau</strong></td><td>Grau, rolê, point e cultura da cidade.</td><td><a href="regras/exclusivas-grau-da-leste.md">exclusivas-grau-da-leste.md</a></td></tr><tr><td><strong>⚖️ Punições</strong></td><td>Níveis de infração e penalidades.</td><td><a href="regras/punicoes.md">punicoes.md</a></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><strong>1. Regras gerais</strong></td><td>Conduta e convivência.</td><td><a href="regras/regras-gerais.md">regras-gerais.md</a></td></tr><tr><td><strong>💰 4. Ações ilegais e horários</strong></td><td>Horários, limites e tempos de espera.</td><td><a href="regras/acoes-ilegais-e-horarios.md">acoes-ilegais-e-horarios.md</a></td></tr><tr><td><strong>🏍️ 8. Regras exclusivas do Grau</strong></td><td>Grau, rolê e cultura da cidade.</td><td><a href="regras/exclusivas-grau-da-leste.md">exclusivas-grau-da-leste.md</a></td></tr><tr><td><strong>⚖️ Punições</strong></td><td>Níveis de infração e penalidades.</td><td><a href="regras/punicoes.md">punicoes.md</a></td></tr></tbody></table>
 
 ## Índice do regulamento
 

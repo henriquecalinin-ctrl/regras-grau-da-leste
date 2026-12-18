@@ -2,7 +2,11 @@
 
 Tem lugar que é sagrado na quebrada. Nessas áreas ninguém mexe com ninguém.
 
-Hospital, delegacia, prefeitura, concessionária, praça de spawn, **point do grau** e garagens públicas.
+{% hint style="danger" %}
+Só a **praça** e o **hospital** são zonas seguras.
+{% endhint %}
+
+Somente **praça de spawn** e **hospital**.
 Nessas áreas é proibido: assalto, sequestro, tiro, VDM e provocação para iniciar ação.
 
 

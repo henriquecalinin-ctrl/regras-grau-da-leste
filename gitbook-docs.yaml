@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Grau da Leste Docs
+  structure:
+    - type: space
+      key: regras
+      title: Regras da Cidade
+      path: regras-da-cidade
+      default: true
+      content:
+        directory: ./
+        language: pt-BR

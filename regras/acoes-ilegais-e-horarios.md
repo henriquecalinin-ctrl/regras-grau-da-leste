@@ -1,6 +1,6 @@
-# 💰 Ações ilegais e horários
+# 💰 4. Ações ilegais e horários
 
-Quer fazer corre? Na Grau da Leste tem hora, tem limite e tem fila. Confere a tabela antes de partir pra ação.
+Horários, limites de participantes e tempos de espera de cada ação criminosa da cidade.
 
 {% hint style="warning" %}
 Horário de Brasília. Fora do horário, a ação **não pode** ser feita.

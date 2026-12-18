@@ -1,6 +1,12 @@
-# ⭐ Regras exclusivas do Grau da Leste
+# 🏍️ Regras exclusivas do Grau da Leste
+
+Essa é a alma da cidade. Grau, rolê, point e cultura de quebrada: aqui tá tudo o que só existe na Grau da Leste.
 
 A cidade é da cultura do **grau**. Aqui a moto é estilo de vida — e tem regra.
+
+{% hint style="danger" %}
+Atropelou dando grau = **VDM** (regra 8.1.2).
+{% endhint %}
 
 ### 8.1 Grau e rolê
 
@@ -29,3 +35,8 @@ A cidade é da cultura do **grau**. Aqui a moto é estilo de vida — e tem regr
 - 8.4.1 Campeonatos de grau acontecem em datas divulgadas no Discord.
 - 8.4.2 Proibido manobra com auxílio de mod ou macro — desclassificação e ban temporário.
 - 8.4.3 Decisão dos jurados é final.
+
+
+---
+
+<p align="center"><strong>GRAU DA LESTE</strong> — A quebrada é nossa, a regra também.</p>

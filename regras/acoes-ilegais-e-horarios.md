@@ -29,7 +29,7 @@ Estas ações podem ser feitas **a qualquer hora**, sem mínimo de policiais, ma
 
 | Ação | Máx. envolvidos | Regra principal |
 |---|---|---|
-| Roubo a pedestre | 3 | **NPC** a qualquer hora; **jogador** só no **horário de assalto** |
+| Roubo a pedestre / veículo | — | **NPC** a qualquer hora; **jogador** só no **horário de assalto** |
 | Furto de moto / carro (parado na rua) | — | Proibido furtar moto de player em **zona segura** |
 | Roubo de veículo com o dono (rendido) | 3 | Exige interação de RP antes; proibido puxar do carro sem RP |
 | Venda de drogas | — | Só nas **áreas da facção** ou na rua com RP; proibido vender em zona segura |

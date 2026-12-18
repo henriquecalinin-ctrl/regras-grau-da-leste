@@ -1,6 +1,6 @@
-# Regras gerais
+# 1. Regras gerais
 
-Salve, cria! Antes de subir na moto, o básico: aqui é respeito, jogo limpo e RP de verdade. Papo reto, quem não segue a base não fica na quebrada.
+Normas de convivência e conduta que valem para todos os jogadores, dentro e fora do personagem.
 
 {% hint style="danger" %}
 **Hack, mod menu, macro ou exploit de bug = banimento permanente** (regra 1.2).

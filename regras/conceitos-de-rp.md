@@ -1,10 +1,6 @@
-# Conceitos de RP
+# 2. Conceitos de RP
 
-Tá ligado no que é RP? Essa é a base do jogo na Grau da Leste. Confere o que é obrigatório e o que é proibido antes de entrar na cidade.
-
-{% hint style="info" %}
-Na coluna **Status** você vê se o conceito é **Obrigatório** ou **Proibido**.
-{% endhint %}
+Definições dos principais termos de roleplay usados neste regulamento. Na coluna **Status**, cada conceito aparece como **Obrigatório** ou **Proibido**.
 
 | Termo | O que é | Status |
 |---|---|---|

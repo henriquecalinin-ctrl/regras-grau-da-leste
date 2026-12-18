@@ -30,10 +30,10 @@ Estas ações podem ser feitas **a qualquer hora**, sem mínimo de policiais, ma
 | Ação | Máx. envolvidos | Regra principal |
 |---|---|---|
 | Roubo a pedestre | 3 | **NPC** a qualquer hora; **jogador** só no **horário de assalto** |
-| Furto de moto / carro (parado na rua) | 2 | Proibido furtar no **point do grau**, em zona segura ou de quem acabou de logar |
+| Furto de moto / carro (parado na rua) | — | Proibido furtar moto de player em **zona segura** |
 | Roubo de veículo com o dono (rendido) | 3 | Exige interação de RP antes; proibido puxar do carro sem RP |
 | Venda de drogas | — | Só nas **áreas da facção** ou na rua com RP; proibido vender em zona segura |
-| Desmanche de veículo | 2 | Só no desmanche da facção |
+| Desmanche de veículo | — | Só no **QG** ou nos **locais marcados no celular** |
 
 - 4.A.1 Ação livre **não** dá direito a sequestro nem a trocar tiro sem motivo de RP.
 - 4.A.2 Mesmo sem horário, vale a **nova vida** e a proibição de ação **30 min antes do restart**.

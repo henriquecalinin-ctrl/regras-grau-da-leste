@@ -1,6 +1,4 @@
-# 🏍️ Regras exclusivas do Grau da Leste
-
-Essa é a alma da cidade. Grau, rolê, point e cultura de quebrada: aqui tá tudo o que só existe na Grau da Leste.
+# 🏍️ 8. Regras exclusivas do Grau da Leste
 
 A cidade é da cultura do **grau**. Aqui a moto é estilo de vida — e tem regra.
 

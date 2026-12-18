@@ -1,6 +1,6 @@
 # ⚖️ Punições
 
-Vacilou, paga. Aqui você vê o tamanho de cada falta e o que acontece com quem quebra regra.
+Classificação das infrações e penalidades aplicadas pela staff.
 
 {% hint style="info" %}
 ⏱️ **Como conta o tempo:** a punição é um **banimento por horas** e o tempo corre

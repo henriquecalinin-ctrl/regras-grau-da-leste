@@ -1,4 +1,6 @@
-# Punições
+# ⚖️ Punições
+
+Vacilou, paga. Aqui você vê o tamanho de cada falta e o que acontece com quem quebra regra.
 
 {% hint style="info" %}
 ⏱️ **Como conta o tempo:** a punição é um **banimento por horas** e o tempo corre
@@ -15,3 +17,8 @@
 - Reincidência sobe um nível.
 - **3 advertências = 1 banimento temporário.**
 - A staff pode aplicar wipe (perda de itens/dinheiro) conforme o caso.
+
+
+---
+
+<p align="center"><strong>GRAU DA LESTE</strong> — A quebrada é nossa, a regra também.</p>

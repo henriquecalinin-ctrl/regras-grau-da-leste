@@ -2,7 +2,9 @@
 
 Horários, limites de participantes e tempos de espera de cada ação criminosa da cidade.
 
-Horário de assalto (roubo a jogador): 22h às 07h, horário do jogo.
+{% hint style="warning" %}
+Horário de assalto (roubo a jogador): **22h às 07h** (horário do jogo).
+{% endhint %}
 
 {% hint style="warning" %}
 Horário de Brasília. Fora do horário, a ação **não pode** ser feita. Além do horário, cada ação tem um **tempo de espera (cooldown)** para não virar assalto toda hora.

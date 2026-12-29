@@ -90,10 +90,6 @@ Estas ações podem ser feitas **a qualquer hora**, sem mínimo de policiais, ma
 
 ### 4.G Roubo a residências
 
-{% hint style="warning" %}
-Horário de assalto: **22h às 07h** (horário do jogo).
-{% endhint %}
-
 * 4.G.1 É proibido o uso de **armas de fogo**. Somente taco, bastão e soco inglês.
 * 4.G.2 A polícia pode deter os bandidos assim que chegar no local.
 * 4.G.3 Nesta ação só pode ser **priorizada a fuga**: deve fugir da polícia e, se cair, dar fuga a pé até ser capturado. Caso caia do veículo e volte para ele, a polícia poderá efetuar disparos no pneu.
